@@ -2,4 +2,5 @@ NeuroStartUp — динамически развивающийся старта�
 - Высокая точность поиска
 - Высокая скорость поиска
 - Низкая цена
+  
 ![Логотип](https://github.com/netology-ds-team/git-homeworks/blob/main/1_self/logo.png)
